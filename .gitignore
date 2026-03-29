@@ -1,0 +1,6 @@
+backend/node_modules/
+.terraform.lock.hcl
+backend/terraform.lock.hcl
+backend/
+terraform/.terraform/*
+backend/.terraform/*

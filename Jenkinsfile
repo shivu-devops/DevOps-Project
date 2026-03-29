@@ -9,6 +9,12 @@ pipeline {
 
     stages {
 
+        stage('git-checkout') {
+            steps {
+                checkout scm
+            }
+        }
+
         stage('Lint') {
             steps {
                 sh '''
